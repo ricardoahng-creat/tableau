@@ -1,0 +1,65 @@
+body {
+    margin: 0;
+    padding: 30px;
+    background-color: #f2f4f7;
+    color: white;
+}
+
+table {
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+    border-collapse: collapse;
+    background: #ffffff;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+    border-radius: 8px;
+    border-collapse: separate;
+    border-spacing: 0 10px;
+}
+
+thead th {
+    background-color: rgb(232, 232, 232);
+    color: rgb(135, 135, 135);
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 14px;
+    padding: 15px 10px;
+    letter-spacing: 0.5px;
+}
+
+td {
+    padding: 18px 12px;
+    text-align: center;
+    font-size: 14px;
+    line-height: 1.5;
+    border: 1px solid #f0f0f0;
+    transition: all 0.2s ease;
+}
+.public{
+    background-color:rgb(0, 154, 204);
+    color:rgb(116, 205 239) ;
+}
+.lane{
+    background-color: rgb(149, 194, 31);
+    color:rgb(116, 205 239) ;
+}
+.aqua{
+    background-color: rgb(232,90,138);
+    color:rgb(116, 205 239) ;
+}
+.aqua2{
+    background-color: rgb(206,6,104);
+    color:rgb(116, 205 239) ;
+}
+.Oldham{
+    background-color: rgb(255,229,158);
+    color:rgb(116, 205 239) ;
+}
+.education{
+    background-color: rgb(19,187,174);
+    color:rgb(116, 205 239);
+}
+.parent{
+   background-color: rgb(217,0,109);
+    color:rgb(116, 205 239); 
+}
